@@ -1,0 +1,329 @@
+<!doctype html><html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>SEASIDE — กฎเซิร์ฟเวอร์</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:20px}body{margin:0;background:#07131b;color:#eaf5f8;font-family:"Noto Sans Thai",Tahoma,sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}
+.top{height:72px;display:flex;align-items:center;justify-content:space-between;padding:0 24px;border-bottom:1px solid #ffffff1e;background:#07131b;position:sticky;top:0;z-index:5}.brand{font-weight:900;letter-spacing:.16em;color:#63d7e7}.top a.back{border:1px solid #ffffff25;border-radius:8px;padding:8px 13px}
+.layout{display:grid;grid-template-columns:250px minmax(0,1fr);min-height:calc(100vh - 72px)}aside{background:#050b10;border-right:1px solid #ffffff18;padding:24px 18px;position:sticky;top:72px;height:calc(100vh - 72px);overflow:auto}aside h2{font-size:18px;margin:0 0 18px}aside nav{display:grid;gap:7px}aside nav a{font-size:14px;padding:10px 12px;border-radius:8px;color:#b7cbd2}aside nav a:hover{background:#102a35;color:#63d7e7}
+main{min-width:0;padding:34px clamp(16px,4vw,52px);max-width:1100px}.intro{padding:30px;border:1px solid #ffffff1b;border-radius:16px;background:linear-gradient(120deg,#0b3343,#0b1a24);margin-bottom:24px}.intro h1{margin:0 0 8px;font-size:clamp(28px,5vw,44px)}.intro p{margin:0;color:#a9c1ca}
+.content{font-size:15px;line-height:1.75}.rule,.rule-title,.section,.subhead,.detail,.penalty{break-inside:avoid;overflow-wrap:anywhere;white-space:pre-wrap;margin:0 0 8px}.rule-title{color:#dff9fc;font-weight:750;background:#0d2935;border-left:4px solid #63d7e7;padding:12px 14px;margin:15px 0 8px;border-radius:0 8px 8px 0}.section{scroll-margin-top:92px;color:#06131b;background:#63d7e7;font-weight:900;font-size:20px;padding:13px 16px;margin:28px 0 14px;border-radius:10px}.subhead{color:#63d7e7;font-weight:800;margin-top:14px}.detail{padding-left:10px;color:#c3d4da}.penalty{color:#ffb2a7;font-weight:700}.spacer{height:5px}
+@media(max-width:800px){.layout{grid-template-columns:1fr}aside{position:static;height:auto;border-right:0;border-bottom:1px solid #ffffff1b}aside nav{grid-template-columns:repeat(2,minmax(0,1fr))}main{padding:18px 14px}}
+</style></head><body><header class="top"><a class="brand" href="index.html">SEASIDE RULES</a><a class="back" href="index.html">← กลับหน้าแรก</a></header>
+<div class="layout"><aside><h2>กฎระเบียบเมือง</h2><nav><a href="#section-1">การรับโทษ และ ประเภทของโทษ</a>
+<a href="#section-2">กฎการใช้ Twitter</a>
+<a href="#section-3">กฏผู้เล่นใหม่</a></nav></aside><main><div class="intro"><h1>กฎเซิร์ฟเวอร์ SEASIDE</h1><p>โปรดอ่านกฎให้ครบถ้วนก่อนเข้าเมือง การเล่นในเซิร์ฟเวอร์ถือว่าผู้เล่นยอมรับกฎและแนวทางของเมือง</p></div><div class="content">
+<div class="rule-title">1\. In Character (IC) คือ การสวมบทบาทเป็นตัวละครภายในเกม โดยการพูด การกระทำ และการตัดสินใจทั้งหมดต้องอยู่ภายใต้บทบาทและบุคลิกของตัวละครนั้น ๆ และไม่ควรนำเรื่องราว ข้อมูล หรือความสัมพันธ์จากชีวิตจริงของผู้เล่นมาเกี่ยวข้องกับการดำเนิน Roleplay\</div>
+<div class="penalty">    โทษ : ปรับ 1M / บำเพ็ญ / ใบเหลือง / ใบแดง หรือ ทั้งใบทั้งปรับทั้งบำเพ็ญ</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="rule-title">2\. Out Of Character (OOC) คือ การพูดคุยหรือการกระทำ นอกบทบาทของตัวละคร เป็นข้อมูลที่เกิดขึ้นในชีวิตจริงหรือการสื่อสารนอกเกม ซึ่งตัวละครในเกมไม่ควรรับรู้ เช่น การพูดถึงชีวิตจริงในเกม ถือเป็นสิ่งที่ไม่ควรกระทำ\</div>
+<div class="penalty">    โทษ : ปรับ 1M / บำเพ็ญ / ใบเหลือง / ใบแดง หรือ ทั้งใบทั้งปรับทั้งบำเพ็ญ</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="rule-title">3\. Meta Gaming (MG) คือ การนำข้อมูลที่รู้จากนอกเกม (OOC) มาใช้ประโยชน์กับ ตัวละครในเกม (IC) ทั้งที่ตัวละครยังไม่มีทางรู้ข้อมูลนั้น เช่น ดูสตรีมแล้วรู้ว่าคนร้ายอยู่ที่ไหน , เพื่อน Discord บอกว่าตัวละครอีกคนอยู่จุดไหนเกม , เห็นชื่อ/ตำแหน่งจาก UI หรือข้อมูลนอกบท แล้วนำมาใช้ใน RP </div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="penalty">   โทษ : ปรับ 1M / บำเพ็ญ / ใบเหลือง / ใบแดง หรือ ทั้งใบทั้งปรับทั้งบำเพ็ญ</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="rule-title">4\. Revenge Kill (RK) คือ ผู้เล่นที่ตายหรือสลบอยู่ ไม่สามารถจำหรือเห็นการทุกอย่างในขณะตอนตายหรือสลบอยู่ได้</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="rule">รวมไปถึง ห้ามบัพขณะสลบ (ยกเว้นขอพูดในสิ่งที่สำคัญและไม่ใช่การบัพ )\</div>
+<div class="penalty">    โทษ : ปรับ 1M / บำเพ็ญ / ใบเหลือง / ใบแดง หรือ ทั้งใบทั้งปรับทั้งบำเพ็ญ</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="rule-title">5\. Breaking Roleplay (BK) คือ การเล่นสตอรี่กับผู้อื่นทุกกรณี แล้วกดออกเกมขณะที่มีสตอรี่อยู่ รวมถึงการกดวาร์ปไปเล่นกิจกรรม ขณะติดคุกอยู่ หรือ ขณะมีสตอรี่อยู่แล้วทำการหนีเข้า SafeZone  หรือขัดการกระทำต่อการทำสตอรี่</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="detail">- หากมีสตอรี่ที่เกิดขึ้นใน Safe Zone ต้องออกจากพื้นที่ภายใน 15นาที เช่นมีปากเสียงทั้ง 2 ฝ่าย ฯลฯ\</div>
+<div class="penalty">  โทษ : ปรับ 1M / บำเพ็ญ / ใบเหลือง / ใบแดง หรือ ทั้งใบทั้งปรับทั้งบำเพ็ญ</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="rule-title">6\. Toxic / Sexual Harassment / Bully คือ การใช้คำพูด การกระทำ หรือการแสดงอารมณ์ในลักษณะที่รุนแรง เหยียดหยาม หยาบคาย หรือสร้างความเดือดร้อนให้ผู้เล่นอื่น ทั้งทางตรงและทางอ้อม เช่น การเหยียดเชื้อชาติ เพศ สีผิว\</div>
+<div class="rule">การพาดพิงหรือเอ่ยถึงบุพการี รวมถึงการสบถหรือใช้คำไม่สุภาพ เช่น คำด่ารุนแรง คำลามก หรือคำพูดที่มีลักษณะ Toxic เกินสมควร ทั้งนี้ขึ้นอยู่กับดุลพินิจของทีมงานในการพิจารณาแต่ละกรณี</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="detail">\- Toxic : คำที่ห้ามบัพ : อีดอก , ตอแหล , เ-็ดแม่ , อวัยวะเพศ [ผู้หญิง] , กระxรี่ ฯลฯ ทั้งทางตรงและทางอ้อม</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="detail">\- Sexual Harassment : ห้ามใช้คำพูดหรือมีพฤติกรรมที่เข้าข่ายคุกคามทางเพศ รวมถึงคำพูดสองแง่สองง่าม หรือการกระทำใด ๆ ที่ทำให้อีกฝ่ายรู้สึกอึดอัดหรือถูกคุกคาม ไม่ว่าทางตรงหรือทางอ้อม</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="detail">   - คำที่ห้ามบัพ : ไล่ให้ไปเป็นกระxรี่ , อวัยวะเพศ [ ตามด้วยลักษณะต่างๆ ] , ฯลฯ ทั้งทางตรงและทางอ้อม</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="detail">\- Bully : การกลั่นแกล้ง กดดัน ดูถูก หรือรังแกผู้อื่นซ้ำ ๆ หรือโดยเจตนา</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="detail">   - คำที่สามารถบัพได้ : เอ๋อ , ปัญญาอ่อน , ใบ้</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="detail">   - คำที่ห้ามบัพ : โรคที่ผิดปกติทางร่างกาย เช่น ออทิสติก , โปลิโอ , HIV ฯลฯ ทั้งทางตรงและทางอ้อม\</div>
+<div class="detail">\- เหยียดเพศ : ห้ามใช้คำพูดหรือถ้อยคำที่มีลักษณะเหยียดเพศ โดยเฉพาะการเรียกตัวละครผู้หญิงด้วยคำสรรพนามที่ใช้เรียกผู้ชาย เช่น พี่ชาย, นาย, เฮีย, ไอ้หนุ่ม หรือคำอื่น ๆ ในลักษณะเดียวกัน โดยมีเจตนาล้อเลียน ประชดประชัน หรือทำให้ผู้เล่นรู้สึกถูกดูหมิ่น</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="detail">\- ห้ามใช้คำพูดหรือการกระทำที่สื่อถึงการเหยียดเชื้อชาติ ศาสนา พระมหากษัตริย์ ไม่ว่าทางตรงหรือทางอ้อม รวมถึงคำหรือสำนวนที่คนทั่วไปเข้าใจได้ว่าเป็นการดูถูก เหยียดหยาม หรือสร้างความไม่เหมาะสมต่อเชื้อชาติ สีผิว หรือสัญชาติของผู้อื่น แม้จะไม่ได้พูดตรง ๆ ก็ตาม</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="detail">\- ห้ามพาดพิงหรือเอ่ยถึงบุพการี : เช่น ครอบครัวไม่สั่งสอน , ที่บ้านไม่สั่งสอน , ไอ้แก่ที่บ้าน , ฯลฯ</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="detail">\- หากมีการบัพที่ผิดกฏจะมีการเพิ่มโทษบำเพ็ญ จำนวนขึ้นอยู่กับคำที่บัพ [ คำพูดซ้ำ ]</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="rule">หมายเหตุ: การล้อเลียน OC จะถือว่าผิดก็ต่อเมื่อผู้เสียหายมีหลักฐานชัดเจน ว่ามีการนำข้อมูล OC ของตนมาใช้ล้อเลียนภายในเกมโดยตรงเท่านั้น\</div>
+<div class="penalty">&amp;#x20;  โทษ : ปรับ 1M / บำเพ็ญ / ใบเหลือง / ใบแดง หรือ ทั้งใบทั้งปรับทั้งบำเพ็ญ</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="rule-title">7\. Drive By (DB) คือ การจงใจหรือเจตนา ขับรถไล่ชนผู้อื่นจนบาดเจ็บ หรือ ตาย หากภาพไม่ตรงควรหยุดรถและขอโทษ\</div>
+<div class="penalty">    โทษ : ปรับ 1M / บำเพ็ญ / ใบเหลือง / ใบแดง หรือ ทั้งใบทั้งปรับทั้งบำเพ็ญ</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="rule-title">8\. Deathmatch (DM) คือ การที่ไล่ฆ่าคนอื่น โดยไม่ได้มีสตอรี่หรือเรื่องราวกันมาก่อน\</div>
+<div class="penalty">    โทษ : ปรับ 1M / บำเพ็ญ / ใบเหลือง / ใบแดง หรือ ทั้งใบทั้งปรับทั้งบำเพ็ญ</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="rule-title">9\. Fail Roleplay คือ การที่ผู้เล่นมีจำนวนเงินที่ ติดลบ จนไม่สามารถดำเนินเรื่องราว หรือ ใช้ชีวิตในเมืองต่อได้\</div>
+<div class="penalty">    โทษ : ตามดุลพินิจทีมงาน</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="rule-title">10\. Safe Zone คือ เป็นพื้นที่ปลอดภัย รวมไปถึง ห้ามกระทำการ ปล้น / ขโมยรถ / ห้ามสร้างความวุ่นวาย ในบริเวณที่เซิร์ฟเวอร์กำหนด เช่น แลนด์ต่างๆ ( ในกรณีเดียวที่จะสามารถบัพได้ ต้องเป็นสตอรี่ต่อเนื่องเท่านั้น )\</div>
+<div class="penalty">    โทษ : ปรับ 1M / บำเพ็ญ / ใบเหลือง หรือ ทั้งใบทั้งปรับทั้งบำเพ็ญ</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="rule-title">11\. Multi ID คือ การเล่นตัวละครมากกว่า 1 บทบาท หรือ การสวมบทบาทผู้อื่น และ รวมถึงไม่อนุญาติให้ผู้เล่นที่โดนใบแดง เล่น 2 บทบาท เด็ดขาด\</div>
+<div class="penalty">    โทษ : ใบแดง / ใบเเดงไม่รีใบ [ถาวร]</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="rule-title">12\. Protect Yourself คือ การอัด Overlay หลักฐาน ไว้เพื่อแจ้ง / แย้ง / ปกป้องตัวเอง</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="rule">( ทุกการเล่นสตอรี่ หรือ กิจกรรมต่างๆ ผู้เล่นทุกคนควร อัด Overlay ไว้ทุกครั้ง เพื่อปกป้องตัวท่านเอง )</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="rule">หมายเหตุ : หากมีคนกดขอ Request Overlay ตามกิจกรรมหรืออื่นๆให้ทำการกด Overlay ตัวเองและเจรจาพูดคุยกัน ( ต้องเปิด FPS / PING / PL ด้วย ) หากกดขอ Request Overlay ผู้เล่นที่กดต้องมีคลิปตอนกด Request Overlay ด้วย</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="rule">\*หากแอดมินพิจารณาว่าเป็นช็อตปกติที่สามารถเกิดขึ้นได้ แล้วฝ่ายที่โดนขอไม่มี OVL </div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="rule">ครั้ง 1 ตักเตือน / ครั้ง 2 โทษปรับ / ครั้ง 3 ปรับ 1M + บำเพ็ญ 300</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="penalty">   โทษ : ปรับ 1M / บำเพ็ญ / ใบเหลือง หรือ ทั้งใบทั้งปรับทั้งบำเพ็ญ</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="rule-title">13\. Spawn Kill คือ การฆ่าหรือทำดาเมจตรงจุดเกิดต่างๆ/การดักจุดเกิดหรือจุดวาร์ปของผู้เล่น</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="detail">   - หากต้องการลูป ผู้ล่าจำเป็นต้องรอขั้นต่ำ 5 นาที เริ่มนับจากตอนที่เกิด จึงจะสามารถฆ่าต่อเนื่องได้</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="rule">(ผู้ล่าสามารถขับรถไล่ตามได้ตามปกติ แต่จะสามารถฆ่าได้หลังจากผ่านไป 5 นาทีแล้วเท่านั้น)</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="detail">   - หากผู้เล่นที่เกิดเองโดยระบบ แล้วมีการบัพหรือทำดำเมจใส่ผู้อื่น จะถือว่ายกเลิก Spawn Kill</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="detail">   -  หากผู้เล่นพร้อมต่อการทำสตอรี่สามารถทำดาเมจได้ทันที เช่น การอุ้มศพเพื่อน ( แต่การเดินและวิ่งปกติ ไม่สามารถทำดาเมจได้ )\</div>
+<div class="penalty">&amp;#x20;   โทษ : ปรับ 1M / บำเพ็ญ / ใบเหลือง หรือ ทั้งใบทั้งปรับทั้งบำเพ็ญ\</div>
+<div class="rule">\</div>
+<div class="rule">&amp;#x9;				ผู้เล่นต้องปฎิบัติตามกฎของเซิร์ฟเวอร์ และ ต้องอ่าน หากโดนโทษจะมาอ้าง &quot; ไม่รู้&quot; ไม่ได้</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="detail">**&amp;#xA0;กฏการแจ้งใบผู้กระทำผิด&amp;#xA0;**</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="rule-title">1\. การแจ้งใบผู้กระทำผิดที่ เกิดระหว่างการเล่นสตอรี่ สามารถแจ้งย้อนหลังได้ไม่เกิน 12 ชม. และ ต้องแจ้งหลังจบสตอรี่แล้วเท่านั้น ส่วนเคส แจ้งใบการกระทำผิดอื่นๆ สามารถแจ้งย้อนหลังได้ไม่เกิน 24 ชม. โดยต้องมีหลักฐานครบถ้วน</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="rule-title">2\. ผู้แจ้ง จะต้องส่งเป็น คลิปหลักฐาน เท่านั้น โดยมีความยาวคลิปขั้นต่ำ 30 วินาทีขึ้นไป และ ตัวคลิป Overlay และต้องเปิดค่า Fps, Ping, Packet loss และต้องมีเสียงพูดคุยในเกมชัดเจน ( Case By Case )\</div>
+<div class="rule">คลิปหลักฐานจะต้องเป็นช่วงก่อนเกิดเหตุการณ์-ระหว่างเกิดเหตุการณ์ที่สามารถดูเหตุการณ์โดยรวมได้ (ตามดุลพินิจทีมงาน)</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="detail">- สามารถนำ หลักฐานของเพื่อน มายื่นแจ้งได้ แต่ ไม่สามารถนำ สตรีม หรือ ไฮไลท์ ของฝ่ายตรงข้าม มาแจ้งได้</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="rule">หากตัวคลิปหลักฐานมีความยาวไม่ถึง 30 วินาที หรือ ตัวคลิปไม่มีเสียง ทีมงานจะไม่รับเรื่องทุกกรณี</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="detail">- หากมีการเเจ้งเเล้วภายในหลักฐานของผู้เเจ้งได้มีการกระทำผิดด้วย ก็จะโดนโทษทั้งผู้เเจ้งเเล้วผู้ถูกเเจ้ง</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="rule">[ Case By Case ]</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="rule-title">3\. ทีมงานจะตรวจสอบเบื้องต้น และ ลงความเห็นในส่วนของทีมงานก่อน เป็นอันดับแรก หากในคลิปหลักฐาน ทีมงานลงความเห็นว่า ผิดปกติ จะดำเนินการในข้อที่ 4</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="rule-title">4\. ตามหาหลักฐานจากฝ่ายที่โดนแจ้ง หากมีหลักฐานมาแย้ง หลักฐานจะถูกทีมงานพิจารณาอีกครั้ง หากทีมงานเล็งเห็นว่า ยังผิดปกติอยู่ จะดำเนินตามขั้นตอนต่อไป แต่ หากไม่มีหลักฐานมาแย้ง จะดำเนินการในข้อที่ 5</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="rule-title">5\. หากแจ้งผู้กระทำผิดใช้โปรแกรมช่วยเล่น ให้อัดคลิป Overlay ช็อตที่ต้องสงสัยว่าโปรมาไม่น้อยกว่า 2 ช็อต เพื่อให้แอดมินช่วยพิจารณาเพิ่มเติม และตรวจสอบต่อไป ( ภายในเซิร์ฟมีระบบกันโปรในการแบนคนที่ใช้โปรเข้ามาอยู่แล้ว แอดมินจะเป็นส่วนเสริมในการตรวจเช็คต่อไป )\</div>
+<div class="rule">\</div>
+<div class="rule-title">6\. ทุกเคสที่แจ้งเข้ามา ทางทีมงานจะตัดสินตามดุลยพินิจของทีมงาน การตัดสินจะเป็น Case by case และ คำตัดสินนั้นถือเป็นที่สิ้นสุด </div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="detail">- การโดนโทษสามารถรับได้ ทั้งใบทั้งปรับทั้งบำเพ็ญ ( Case By Case )</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="rule-title">7\. หากผู้เล่นคนเดิมกระทำผิดซ้ำในข้อหาเดิมจะเพิ่มโทษหนักขึ้นเรื่อยๆ ตามดุลยพินิจแอดมินและทีมงาน</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="rule-title">8\. กรณีโดนใบเหลืองจะโดนโทษบำเพ็ญขั้นต่ำ 1,000ไม้</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="rule-title">9\. หากผู้เล่นโดนโทษแล้ว ไม่สามารถนำมาบัพแซะกันได้ [ โทษ : ปรับ / บำเพ็ญ ] </div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="rule-title">10\. หลักฐานจากตัว K สามารถนำมาแจ้งได้ แต่ผู้แจ้งต้องมีหลักฐานมุมตัวเอง และ ส่งชื่อผู้ต้องสงสัยด้วย</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="rule-title">11\. หากมีการเเจ้งการกกระทำผิดเข้ามา เเล้วผู้เเจ้งต้องการที่จะเเย้ง ต้องมีหลักฐานชัดเจนสอดคล้องกับเหตุการณ์ ถ้าหลักฐานมีมูลเเละชัดเจนพอจะมีการนำมาพิจารณาอีกครั้งตามความเหมาะสม แต่หากมีการประกาศโทษไปแล้วจะไม่สามารถมาเเย้งย้อนหลังได้</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="rule">ตามดุลยพินิจของแอดมินและทีมงาน</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="section" id="section-1">## การรับโทษ และ ประเภทของโทษ</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="subhead">🟨โทษใบเหลือง </div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="detail">- โทษนี้เป็นโทษในรูปแบบการตักเตือน หากผู้เล่นมีการกระทำความผิดอื่นๆ หลังจากได้รับโทษใบเหลืองไป  (เช่น ใบเหลือง 2 ใบ = ใบแดง) จะเป็นการเพิ่มโทษตามการกระทำที่เกิดขึ้น \*\*หมายเหตุควรอ่านกฎให้ชัดเจนและอ่านอัพเดตกฎก่อนเล่น\</div>
+<div class="rule">  \</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="subhead">🟥โทษใบแดง</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="detail">- โทษนี้ เป็นโทษในรูปแบบของการลงโทษ ผู้ที่ได้รับโทษนี้จะถูกแบนออกจากระบบ และไม่สามารถเข้าร่วมเล่นการสวมบทบาทในเซิฟเวอร์ได้\</div>
+<div class="rule">  \</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="subhead">🟥❌โทษใบเเดงไม่รีใบ</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="detail">- โทษนี้ เป็นโทษในรูปแบบของการลงโทษที่ร้ายเเรงที่สุด คือการเเบนออกจาก Server ถาวร</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="rule">&amp;#x9;🧹บำเพ็ญ</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="penalty">- หากก่อกวนผู้บำเพ็ญ / บัพ / แซะ / ล้อหลอก หรือ การกระทำที่ไม่สมควร ( โทษ : ปรับ 1M / บำเพ็ญ / ใบเหลือง )</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="rule">&amp;#x9;🧹กรณีช่วยเพื่อนบำเพ็ญ</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="detail">- หากโดนบำเพ็ญเกิน 2,000ไม้ สามารถให้เพื่อนช่วยเหลือได้</div>
+<div class="detail">- การช่วยเหลือ สามารถช่วยได้ไม่เกิน 3 คน คนละไม่เกิน 300ไม้ แต่การบำเพ็ญของผู้กระทำผิด ต้องไม่ต่ำกว่า 2,000 เช่น ผู้กระทำผิดมีโทษ 2,300ไม้ จะสามารถแบ่งได้สูงสุด 300 ไม้</div>
+<div class="detail">- กรณีโทษบำเพ็ญเกิน 10,000ไม้ สามารถให้เพื่อนช่วยได้ไม่เกิน 5คน คนละไม่เกิน 500ไม้ เช่น ผู้กระทำผิดมีโทษ 10,000ไม้ จะสามารถแบ่งได้ 5คน คนละ 500ไม้ ผู้กระทำผิดจะโดนโทษ 7,500ไม้</div>
+<div class="detail">- กรณีโทษบำเพ็ญเกิน 15,000ไม้ขึ้นไป สามารถให้เพื่อนช่วยได้ทั้งหมด 30%ของจำนวนไม้ที่โดน ไม่เกิน 5คน เช่น ผู้กระทำผิดมีโทษ 15,000ไม้ จะสามารถแบ่งช่วยได้ 30% = 4,500ไม้ ผู้กระทำผิดจะโดนโทษ 10,500ไม้</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="rule">\</div>
+<div class="detail">\---โดนใบเเดง 2 ครั้ง = ใบเเดงถาวร---</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="rule">ตามดุลยพินิจของแอดมินและทีมงาน</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="section" id="section-2">## กฎการใช้ Twitter</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="rule-title">1\. ห้ามToxicและห้ามบัพ,ด่า,แซะ,ล้อหลอก ในทวิต หรือถ่ายรูปศพลงทวิต (สามารถทำได้ต่อเมื่อมีปลอกแขน Story ( ปลอกแขนสีเขียว ) ตามกฏประเทศ) </div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="penalty">โทษ : ปรับ1M / บำเพ็ญ / ใบเหลือง / ใบเเดง </div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="rule-title">2\. ห้าม โพสต์ลิ้ง OC ที่ไม่เกี่ยวข้องกับ IC ลง Twitter ยกเว้น Copy Link รูปภาพมาผิดในกรณีขายของ โทษ : ปรับ1M / บำเพ็ญ / ใบเหลือง / ใบเเดง </div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="rule-title">3\. ห้าม ลงรูปภาพ OC    โทษ : ปรับ1M / บำเพ็ญ / ใบเหลือง / ใบเเดง </div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="rule-title">4\. ห้าม ลงสื่อ อนาจาร 18+   โทษ : ปรับ1M / บำเพ็ญ / ใบเหลือง / ใบเเดง </div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="rule-title">5\. ห้าม เรียก นายกใน Twitter  โทษ : ปรับ1M / บำเพ็ญ / ใบเหลือง / ใบเเดง\</div>
+<div class="rule-title">6\. ห้าม โพสต์โค้ด PIN ในทวิตเด็ดขาด  โทษ : ปรับ1M / บำเพ็ญ / ใบเหลือง / ใบเเดง </div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="rule-title">7\. ห้าม โพสต์ซิ้อ-ขาย OC ในทวิตเด็ดขาด  โทษ : ใบเเดง </div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="rule-title">8\. ห้ามนำรูป OC ผู้อื่นมาตั้งเป็นโปรไฟล์ตัวเอง โทษ : ปรับ1M / บำเพ็ญ / ใบเหลือง / ใบเเดง </div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="rule-title">9\. ห้ามฟลัดทวิต โทษ : ปรับ1M / บำเพ็ญ / ใบเหลือง / ใบเเดง </div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="rule">ตามดุลยพินิจของแอดมินและทีมงาน</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="section" id="section-3">## กฏผู้เล่นใหม่</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="rule-title">1\. ชื่อ Steam กับชื่อ IC ต้องตรงกัน ( โทษ : ปรับ 1M )</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="rule-title">2\. ไม่สร้างความรบกวนทางเสียง หรือสร้างความรำคาญใดๆ แก่ผู้เล่นท่านอื่น รวมถึง บูทไมค์, เปิดไมค์ Auto ( โทษ : ปรับ 1M หรือ ใบเหลือง )</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="rule-title">3\. ห้าม นำสตอรี่จากเมืองอื่น หรือการใช้ชีวิตของอีกฝั่งที่เมืองอื่นมาบัพกันเด็ดขาด ( โทษ : ปรับ 1M หรือ ใบเหลือง )</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="rule-title">4\. บัตรผู้เล่นใหม่ [New Player Card] มีระยะเวลาคุ้มครอง 7 วัน ตามเวลาจริง </div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="rule-title">5\. เมื่อมีรายชื่อในครอบครัวและแก๊ง [ขึ้นกับทางสภาแล้ว] บัตรผู้เล่นใหม่จะถือว่าไม่มีผล </div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="rule-title">6\. หากมีการกระทำผิดโทษใบโดยเวลาเล่นรวมไม่ถึง 36ชม. [ โทษ : ใบแดง ] [ตามดุลพินิจของทีมงาน]</div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="spacer" aria-hidden="true"></div>
+<div class="rule">ตามดุลยพินิจของแอดมินและทีมงาน</div>
+</div></main></div></body></html>
